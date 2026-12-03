@@ -3,7 +3,7 @@ services:
     name: ipl-auction-simulator
     runtime: node
     plan: free
-    buildCommand: npm install && npm --prefix server install && npm --prefix client install && npm run build
+    buildCommand: npm install --include=dev && npm --prefix server install --include=dev && npm --prefix client install --include=dev && npm --prefix server run prisma:generate && npm run build
     startCommand: npm --prefix server run prisma:push && npm run start
     healthCheckPath: /api/health
     envVars:
