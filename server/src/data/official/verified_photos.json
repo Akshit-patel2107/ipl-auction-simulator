@@ -1,0 +1,694 @@
+{
+  "generatedAt": "2026-12-02T14:26:09.927Z",
+  "count": 172,
+  "photos": {
+    "piyush-chawla": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Piyush_Chawla_2019.jpg/500px-Piyush_Chawla_2019.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Piyush_Chawla"
+    },
+    "tim-southee": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Tim_Southee_ONZM_%28cropped%29.jpg/500px-Tim_Southee_ONZM_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Tim_Southee"
+    },
+    "shakib-al-hasan": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Shakib_Al_Hasan_%284%29_%28cropped%29.jpg/500px-Shakib_Al_Hasan_%284%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Shakib_Al_Hasan"
+    },
+    "manish-pandey": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Manish_Pandey_%283%29.jpg/500px-Manish_Pandey_%283%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Manish_Pandey"
+    },
+    "kane-williamson": {
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Kane_Williamson_in_2019.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Kane_Williamson"
+    },
+    "marcus-stoinis": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/2018.01.21.15.22.25-Stoinis_%2839081521620%29.jpg/500px-2018.01.21.15.22.25-Stoinis_%2839081521620%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Marcus_Stoinis"
+    },
+    "ajinkya-rahane": {
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/96/Ajinkya_Rahane_2016_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ajinkya_Rahane"
+    },
+    "jos-buttler": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Jos_Buttler_in_2023.jpg/500px-Jos_Buttler_in_2023.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Jos_Buttler"
+    },
+    "glenn-maxwell": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Glen_Maxwell_2026_%28cropped%29.jpg/500px-Glen_Maxwell_2026_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Glenn_Maxwell"
+    },
+    "bhuvneshwar-kumar": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Bhuvneshwar_kumar_With_Rashid_Zirak_%28Bhuvneshwar_Kumar_cropped%29.jpg/500px-Bhuvneshwar_kumar_With_Rashid_Zirak_%28Bhuvneshwar_Kumar_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Bhuvneshwar_Kumar"
+    },
+    "quinton-de-kock": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/QUINTON_DE_KOCK_%2815681398316%29.jpg/500px-QUINTON_DE_KOCK_%2815681398316%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Quinton_de_Kock"
+    },
+    "yuzvendra-chahal": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Yuzvendra_Chahal_in_PMO_New_Delhi.jpg/500px-Yuzvendra_Chahal_in_PMO_New_Delhi.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Yuzvendra_Chahal"
+    },
+    "kl-rahul": {
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/69/KL_Rahul_at_Femina_Miss_India_2018_Grand_Finale_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "sourceUrl": "https://en.wikipedia.org/wiki/KL_Rahul"
+    },
+    "mustafizur-rahman": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Mustafizur_Rahman_%284%29_%28cropped%29.jpg/500px-Mustafizur_Rahman_%284%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Mustafizur_Rahman"
+    },
+    "rishabh-pant": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Rishabh_Pant.jpg/500px-Rishabh_Pant.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Rishabh_Pant"
+    },
+    "mohammad-shami": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Mohammed_Shami_Arjuna_Award_%28cropped%29.jpg/500px-Mohammed_Shami_Arjuna_Award_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Mohammed_Shami"
+    },
+    "moeen-ali": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/2018.01.06.17.47.32-Moeen_Ali_%2838876905344%29_%28cropped%29.jpg/500px-2018.01.06.17.47.32-Moeen_Ali_%2838876905344%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Moeen_Ali"
+    },
+    "ishant-sharma": {
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/06/Ishant_Sharma_4.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ishant_Sharma"
+    },
+    "adil-rashid": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/1_13_Adil_Rashid_%28cropped%29.jpg/500px-1_13_Adil_Rashid_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Adil_Rashid"
+    },
+    "trent-boult": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/2018.02.03.22.23.14-AUSvNZL_T20_AUS_innings%2C_SCG_%2839533156665%29.jpg/500px-2018.02.03.22.23.14-AUSvNZL_T20_AUS_innings%2C_SCG_%2839533156665%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Trent_Boult"
+    },
+    "umesh-yadav": {
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Umesh_Yadav.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Umesh_Yadav"
+    },
+    "mohammad-nabi": {
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/49/Mohammad_Nabi-Australia.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Mohammad_Nabi"
+    },
+    "jonny-bairstow": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/2_05_Bairstow_out.jpg/500px-2_05_Bairstow_out.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Jonny_Bairstow"
+    },
+    "mayank-agarawal": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/2_38_Agarwal_mugshot.jpg/500px-2_38_Agarwal_mugshot.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Mayank_Agarwal"
+    },
+    "jason-holder": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Jason_Holder.jpg/500px-Jason_Holder.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Jason_Holder"
+    },
+    "kagiso-rabada": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/RSA_vs_AUS_Day_2_-_Kagiso_Rabada.jpg/500px-RSA_vs_AUS_Day_2_-_Kagiso_Rabada.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Kagiso_Rabada"
+    },
+    "shreyas-iyer": {
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Shreyas_Iyer_snapped_at_the_airport_%28Cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Shreyas_Iyer"
+    },
+    "krunal-pandya": {
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Krunal_Pandya_and_Hardik_Pandya_%28cropped%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Krunal_Pandya"
+    },
+    "ishan-kishan": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Ishan_Kishan.jpg/500px-Ishan_Kishan.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ishan_Kishan"
+    },
+    "arshdeep-singh": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Prime_Minister_Of_Bharat_Shri_Narendra_Damodardas_Modi_with_Arshdeep_Singh_Family_%28Cropped%29.jpg/500px-Prime_Minister_Of_Bharat_Shri_Narendra_Damodardas_Modi_with_Arshdeep_Singh_Family_%28Cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Arshdeep_Singh"
+    },
+    "mitchell-marsh": {
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/73/Mitchell_Marsh.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Mitchell_Marsh"
+    },
+    "mitchell-starc": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/RSA_vs_AUS_Day_1_-_Mitchel_Starch_-2.jpg/500px-RSA_vs_AUS_Day_1_-_Mitchel_Starch_-2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Mitchell_Starc"
+    },
+    "jaydev-unadkat": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/2_09_Jaydev_Unadkat_1.jpg/500px-2_09_Jaydev_Unadkat_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Jaydev_Unadkat"
+    },
+    "sikandar-raza": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Sikandar_Raza_2022.jpg/500px-Sikandar_Raza_2022.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Sikandar_Raza"
+    },
+    "deepak-chahar": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Deepak_Chahar.jpg/500px-Deepak_Chahar.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Deepak_Chahar"
+    },
+    "adam-zampa": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Adam_Zampa_2023.jpg/500px-Adam_Zampa_2023.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Adam_Zampa"
+    },
+    "aiden-markram": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Aiden_Markram_interview_after_WTC_final_2025_%28cropped%29.png/500px-Aiden_Markram_interview_after_WTC_final_2025_%28cropped%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Aiden_Markram"
+    },
+    "sam-curran": {
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1b/The_Prime_Minister_welcomes_the_World_Cup_winning_cricketers_%2852764650104%29_-_Sam_Curran_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Sam_Curran"
+    },
+    "mohammed-siraj": {
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/da/Prime_Minister_Of_Bharat_Shri_Narendra_Damodardas_Modi_with_Mohammad_Siraj_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Mohammed_Siraj"
+    },
+    "wanindu-hasaranga": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Waniya.jpg/500px-Waniya.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Wanindu_Hasaranga"
+    },
+    "washington-sundar": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Washington_Sundar.jpg/500px-Washington_Sundar.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Washington_Sundar"
+    },
+    "wayne-parnell": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/WAYNE_PARNELL_%2815520474620%29.jpg/500px-WAYNE_PARNELL_%2815520474620%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Wayne_Parnell"
+    },
+    "taskin-ahmed": {
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c7/2023-08-05_Prime_Minister_Sheikh_Hasina_presents_Sheikh_Kamal_National_Sports_Council_Award_%28PID-0014441%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Taskin_Ahmed"
+    },
+    "litton-das": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Liton_Das_%283%29_%28cropped%29.jpg/500px-Liton_Das_%283%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Litton_Das"
+    },
+    "karn-sharma": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Karn_Sharma_2015.jpg/500px-Karn_Sharma_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Karn_Sharma"
+    },
+    "reeza-hendricks": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/REEZA_HENDRICKS_%2815519916117%29.jpg/500px-REEZA_HENDRICKS_%2815519916117%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Reeza_Hendricks"
+    },
+    "lockie-ferguson": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Lockie_Ferguson.jpg/500px-Lockie_Ferguson.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Lockie_Ferguson"
+    },
+    "harry-tector": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Harry_Tector_2022.jpg/500px-Harry_Tector_2022.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Harry_Tector"
+    },
+    "josh-hazlewood": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/RSA_vs_AUS_Day_1_-_Josh_Hazlewood-1_%28cropped%29.jpg/500px-RSA_vs_AUS_Day_1_-_Josh_Hazlewood-1_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Josh_Hazlewood"
+    },
+    "gulbadin-naib": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Gulbadin_Naib.jpg/500px-Gulbadin_Naib.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Gulbadin_Naib"
+    },
+    "sam-billings": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Sam_Billings_Kent_V_Surrey_2015_at_Kia_Oval_Cricket_Ground_%2827190750944%29.jpg/500px-Sam_Billings_Kent_V_Surrey_2015_at_Kia_Oval_Cricket_Ground_%2827190750944%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Sam_Billings"
+    },
+    "karun-nair": {
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Karun_nair_With_Rashid_Zirak.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Karun_Nair"
+    },
+    "prithvi-shaw": {
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Prithvi_shaw.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Prithvi_Shaw"
+    },
+    "vijay-shankar": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Vijay_Shankar_4.jpg/500px-Vijay_Shankar_4.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Vijay_Shankar"
+    },
+    "shai-hope": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Shai_Hope.jpg/500px-Shai_Hope.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Shai_Hope"
+    },
+    "khaleel-ahmed": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/2_29_Khaleel_mugshot.jpg/500px-2_29_Khaleel_mugshot.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Khaleel_Ahmed"
+    },
+    "manan-vohra": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/MananVohra_Magic_book_of_record.jpg/500px-MananVohra_Magic_book_of_record.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Manan_Vohra"
+    },
+    "kyle-mayers": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Kyle_Mayers_batting_at_Perth_Stadium%2C_First_Test_Australia_versus_West_Indies%2C_2_December_2022_08.jpg/500px-Kyle_Mayers_batting_at_Perth_Stadium%2C_First_Test_Australia_versus_West_Indies%2C_2_December_2022_08.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Kyle_Mayers"
+    },
+    "andrew-tye": {
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/af/2018.02.03.20.38.56-AUSvNZL_T20_NZL_innings%2C_SCG-0001_%2838618205890%29_%28Tye_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Andrew_Tye"
+    },
+    "prasidh-krishna": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Prasidh_Krishna.jpg/500px-Prasidh_Krishna.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Prasidh_Krishna"
+    },
+    "venkatesh-iyer": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Venkatesh_Iyer.png/500px-Venkatesh_Iyer.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Venkatesh_Iyer"
+    },
+    "lungi-ngidi": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Lungi_Ngidi_2022.jpg/500px-Lungi_Ngidi_2022.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Lungi_Ngidi"
+    },
+    "jofra-archer": {
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/de/Jofra_Archer_%283%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Jofra_Archer"
+    },
+    "t-natarajan": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/T_Natarajan.jpg/500px-T_Natarajan.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/T._Natarajan"
+    },
+    "mujeeb-ur-rahman": {
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Mujeeb_Ur_Rahman_celebrating.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Mujeeb_Ur_Rahman"
+    },
+    "devdutt-padikkal": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Devdutt_Padikkal.jpg/500px-Devdutt_Padikkal.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Devdutt_Padikkal"
+    },
+    "rilee-rossouw": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/RILEE_ROSSOUW_%2815706681502%29.jpg/500px-RILEE_ROSSOUW_%2815706681502%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Rilee_Rossouw"
+    },
+    "ashton-agar": {
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8a/2018.02.03.20.31.23-AUSvNZL_T20_NZL_innings%2C_SCG-0002_%2838618210190%29_%28Agar_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ashton_Agar"
+    },
+    "shreyas-gopal": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Rajasthan_Royals_player_Shreyas_Gopal_in_a_post-match_presentation_during_2019_Indian_Premier_League.png/500px-Rajasthan_Royals_player_Shreyas_Gopal_in_a_post-match_presentation_during_2019_Indian_Premier_League.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Shreyas_Gopal"
+    },
+    "phil-salt": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/2_02_Phil_Salt.jpg/500px-2_02_Phil_Salt.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Phil_Salt"
+    },
+    "roston-chase": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Roston_Chase_batting_at_Perth_Stadium%2C_First_Test_Australia_versus_West_Indies%2C_2_December_2022_09.jpg/500px-Roston_Chase_batting_at_Perth_Stadium%2C_First_Test_Australia_versus_West_Indies%2C_2_December_2022_09.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Roston_Chase"
+    },
+    "harry-brook": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Harry_Brook_County_cricket_cropped.jpg/500px-Harry_Brook_County_cricket_cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Harry_Brook"
+    },
+    "cameron-green": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/RSA_vs_AUS_Day_4-Cameron_Green-1.jpg/500px-RSA_vs_AUS_Day_4-Cameron_Green-1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Cameron_Green"
+    },
+    "fazalhaq-farooqi": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Fazalhaq_Farooqi.jpg/500px-Fazalhaq_Farooqi.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Fazalhaq_Farooqi"
+    },
+    "rishad-hossain": {
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/84/Rishad_Hossain%2C_2025-02-08_Fortune_Barishal_BPL_2025_Champions_Trophy_Presentation_Dhaka_%28PID-0003668%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Rishad_Hossain"
+    },
+    "reece-topley": {
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/34/Reece_Topley_%28cropped%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Reece_Topley"
+    },
+    "jacob-duffy": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/1_01_Jacob_Duffy.jpg/500px-1_01_Jacob_Duffy.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Jacob_Duffy"
+    },
+    "keshav-maharaj": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/New_face_6-_Keshav_Maharaj.jpg/500px-New_face_6-_Keshav_Maharaj.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Keshav_Maharaj"
+    },
+    "josh-inglis": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/RSA_vs_AUS_Day_3-Josh_Inglis_04.jpg/500px-RSA_vs_AUS_Day_3-Josh_Inglis_04.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Josh_Inglis"
+    },
+    "murugan-ashwin": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/M_Ashwin.jpg/500px-M_Ashwin.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Murugan_Ashwin"
+    },
+    "alex-carey": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Alex_Carey_wicket-keeping_Ashes_2021_%28cropped_2%29.jpg/500px-Alex_Carey_wicket-keeping_Ashes_2021_%28cropped_2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Alex_Carey"
+    },
+    "tushar-deshpande": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Tushar_Deshpande.jpg/500px-Tushar_Deshpande.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Tushar_Deshpande"
+    },
+    "ibrahim-zadran": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Ibrahim_Zadran.jpg/500px-Ibrahim_Zadran.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ibrahim_Zadran"
+    },
+    "shoriful-islam": {
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/83/Shoriful_Islam%2C_2024_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Shoriful_Islam"
+    },
+    "tanzim-hasan-sakib": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Tanzim_Hasan_Sakib_in_2024.jpg/500px-Tanzim_Hasan_Sakib_in_2024.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Tanzim_Hasan_Sakib"
+    },
+    "sean-abbott": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Sean_Abbott_playing_for_the_Sydney_Sixers.jpg/500px-Sean_Abbott_playing_for_the_Sydney_Sixers.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Sean_Abbott"
+    },
+    "jason-behrendorff": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Jason_behrendorff.jpg/500px-Jason_behrendorff.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Jason_Behrendorff"
+    },
+    "kyle-jamieson": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Kyle_Jamieson_2015_%28cropped%29.jpg/500px-Kyle_Jamieson_2015_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Kyle_Jamieson"
+    },
+    "mehidy-hasan-miraz": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/%E0%A6%AE%E0%A7%87%E0%A6%B9%E0%A7%87%E0%A6%A6%E0%A7%80_%E0%A6%B9%E0%A6%BE%E0%A6%B8%E0%A6%BE%E0%A6%A8_%E0%A6%AE%E0%A6%BF%E0%A6%B0%E0%A6%BE%E0%A6%9C_%28cropped%29.jpg/500px-%E0%A6%AE%E0%A7%87%E0%A6%B9%E0%A7%87%E0%A6%A6%E0%A7%80_%E0%A6%B9%E0%A6%BE%E0%A6%B8%E0%A6%BE%E0%A6%A8_%E0%A6%AE%E0%A6%BF%E0%A6%B0%E0%A6%BE%E0%A6%9C_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Mehidy_Hasan_Miraz"
+    },
+    "towhid-hridoy": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Towhid_Hridoy.jpg/500px-Towhid_Hridoy.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Towhid_Hridoy"
+    },
+    "daniel-sams": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Daniel_Sams_Batting.jpg/500px-Daniel_Sams_Batting.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Daniel_Sams"
+    },
+    "marco-jansen": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/RSA_vs_AUS_Day_2_-_Marco_Jansen.jpg/500px-RSA_vs_AUS_Day_2_-_Marco_Jansen.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Marco_Jansen"
+    },
+    "rachin-ravindra": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Rachin_Ravindra.jpg/500px-Rachin_Ravindra.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Rachin_Ravindra"
+    },
+    "umran-malik": {
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/93/Umran_Malik_in_GGM.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Umran_Malik"
+    },
+    "tymal-mills": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Tom_Craddock_%28left%29_and_Tymal_Mills_%28right%29_%28cropped%29.jpg/500px-Tom_Craddock_%28left%29_and_Tymal_Mills_%28right%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Tymal_Mills"
+    },
+    "ashton-turner": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/ASHTON_TURNER_%2815520068750%29.jpg/500px-ASHTON_TURNER_%2815520068750%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ashton_Turner"
+    },
+    "billy-stanlake": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/2018.02.03.19.47.57-Billy_Stanlake_%2840429028151%29.jpg/500px-2018.02.03.19.47.57-Billy_Stanlake_%2840429028151%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Billy_Stanlake"
+    },
+    "jhye-richardson": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/1_07_Jhye.jpg/500px-1_07_Jhye.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Jhye_Richardson"
+    },
+    "will-jacks": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/4_20_Will_Jacks.jpg/500px-4_20_Will_Jacks.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Will_Jacks"
+    },
+    "ben-sears": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/2_10_Ben_Sears_%28cropped%29.jpg/500px-2_10_Ben_Sears_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ben_Sears"
+    },
+    "james-vince": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/James_Vince_2023.jpg/500px-James_Vince_2023.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/James_Vince"
+    },
+    "unmukt-chand": {
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/35/Unmukt_Chand.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Unmukt_Chand"
+    },
+    "ben-duckett": {
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fd/3_31_Another_four_%28Ben_Duckett_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ben_Duckett"
+    },
+    "sachin-baby": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Sachin_baby.jpg/500px-Sachin_baby.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Sachin_Baby"
+    },
+    "saqib-mahmood": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/2_20_Saqib_Mahmood.jpg/500px-2_20_Saqib_Mahmood.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Saqib_Mahmood"
+    },
+    "ben-dwarshuis": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/20261111_Dwarshuis.jpg/500px-20261111_Dwarshuis.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ben_Dwarshuis"
+    },
+    "gerald-coetzee": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/RSA_vs_AUS_Day_2_-_Gerald_Coetzee.jpg/500px-RSA_vs_AUS_Day_2_-_Gerald_Coetzee.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Gerald_Coetzee"
+    },
+    "suyash-sharma": {
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Suyash_Sharma.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Suyash_Sharma"
+    },
+    "wiaan-mulder": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/RSA_vs_AUS_Day_2-38.jpg/500px-RSA_vs_AUS_Day_2-38.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Wiaan_Mulder"
+    },
+    "suyash-prabhudessai": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Suyash_Prabhudessai.jpg/500px-Suyash_Prabhudessai.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Suyash_Prabhudessai"
+    },
+    "rasikh-salam-dar": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/IG_20231222_080959.jpg/500px-IG_20231222_080959.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Rasikh_Salam"
+    },
+    "rehan-ahmed": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/3_57_Rehan_Ahmed.jpg/500px-3_57_Rehan_Ahmed.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Rehan_Ahmed"
+    },
+    "richard-gleeson": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Richard_Gleeson.jpg/500px-Richard_Gleeson.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Richard_Gleeson"
+    },
+    "anmolpreet-singh": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Anmolpreet_Singh_2.jpg/500px-Anmolpreet_Singh_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Anmolpreet_Singh"
+    },
+    "ryan-rickelton": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/2_40_Ryan_Rickleton.jpg/500px-2_40_Ryan_Rickleton.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ryan_Rickelton"
+    },
+    "akash-deep": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Akash_Deep.jpg/500px-Akash_Deep.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Akash_Deep"
+    },
+    "sameer-rizvi": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Sameer_rizvi_With_Rashid_Zirak.jpg/500px-Sameer_rizvi_With_Rashid_Zirak.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Sameer_Rizvi"
+    },
+    "cooper-connolly": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/RSA_vs_AUS_Day_-Cooper_Connolly-1.jpg/500px-RSA_vs_AUS_Day_-Cooper_Connolly-1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Cooper_Connolly"
+    },
+    "brydon-carse": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/1_24_Brydon_Carse.jpg/500px-1_24_Brydon_Carse.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Brydon_Carse"
+    },
+    "sanvir-singh": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Sanvir_Singh.jpg/500px-Sanvir_Singh.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Sanvir_Singh"
+    },
+    "arjun-tendulkar": {
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/05/Sachin_Tendulkar_family_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Arjun_Tendulkar"
+    },
+    "tom-kohler-cadmore": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/1_35_Tom_Kohler-Cadmore.jpg/500px-1_35_Tom_Kohler-Cadmore.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Tom_Kohler-Cadmore"
+    },
+    "sumit-kumar": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Sumit_kumar3.jpg/500px-Sumit_kumar3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Sumit_Kumar"
+    },
+    "anshul-kamboj": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Anshul_Kamboj.jpg/500px-Anshul_Kamboj.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Anshul_Kamboj"
+    },
+    "jamie-overton": {
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Jamie_Overton.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Jamie_Overton"
+    },
+    "michael-neser": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/20251224_Michael_Neser_01.jpg/500px-20251224_Michael_Neser_01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Michael_Neser"
+    },
+    "matthew-potts": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/2_14_Matthew_Potts_mugshot.jpg/500px-2_14_Matthew_Potts_mugshot.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Matthew_Potts"
+    },
+    "nahid-rana": {
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Nahid_Rana_2024_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Nahid_Rana"
+    },
+    "olly-stone": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Olly_Stone.jpg/500px-Olly_Stone.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Olly_Stone"
+    },
+    "arab-gul": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Flag_of_Afghanistan_%282013%E2%80%932021%29.svg/500px-Flag_of_Afghanistan_%282013%E2%80%932021%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Afghanistan_national_cricket_team"
+    },
+    "andre-russell": {
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Andre_Russell_%281%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Andre_Russell"
+    },
+    "axar-patel": {
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Axar_Patel_in_PMO_New_Delhi.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Axar_Patel"
+    },
+    "baba-aparajith": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Baba_Aparajith.jpg/500px-Baba_Aparajith.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Baba_Aparajith"
+    },
+    "beau-webster": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/2_10_Beau_Webster_mugshot.jpg/500px-2_10_Beau_Webster_mugshot.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Beau_Webster"
+    },
+    "chetan-sharma": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Chetan_Sharma_Cricketer.jpg/500px-Chetan_Sharma_Cricketer.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Chetan_Sharma"
+    },
+    "daniel-worrall": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Dan_Worrall_May_2026.jpg/500px-Dan_Worrall_May_2026.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Daniel_Worrall"
+    },
+    "daniel-lawrence": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Dan_Lawrence_May_2026.jpg/500px-Dan_Lawrence_May_2026.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Dan_Lawrence"
+    },
+    "dhruv-jurel": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Dhruv_Jurel.jpg/500px-Dhruv_Jurel.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Dhruv_Jurel"
+    },
+    "dinesh-bana": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/en/thumb/4/41/Flag_of_India.svg/500px-Flag_of_India.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/India_national_under-19_cricket_team"
+    },
+    "faridoon-dawoodzai": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Flag_of_Afghanistan_%282013%E2%80%932021%29.svg/500px-Flag_of_Afghanistan_%282013%E2%80%932021%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Afghanistan_A_cricket_team"
+    },
+    "hardik-pandya": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Hardik_Pandya_in_PMO_New_Delhi.jpg/500px-Hardik_Pandya_in_PMO_New_Delhi.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Hardik_Pandya"
+    },
+    "jasprit-bumrah": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Jasprit_Bumrah_in_PMO_New_Delhi.jpg/500px-Jasprit_Bumrah_in_PMO_New_Delhi.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Jasprit_Bumrah"
+    },
+    "kuldeep-yadav": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Kuldeep_Yadav_in_PMO_New_Delhi.jpg/500px-Kuldeep_Yadav_in_PMO_New_Delhi.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Kuldeep_Yadav"
+    },
+    "kyle-verreynne": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/RSA_vs_AUS_Day_-Kyle_Verreynne-1.jpg/500px-RSA_vs_AUS_Day_-Kyle_Verreynne-1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Kyle_Verreynne"
+    },
+    "leus-du-plooy": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/2_07_Leus_du_Plooy.jpg/500px-2_07_Leus_du_Plooy.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Leus_du_Plooy"
+    },
+    "ms-dhoni": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/MS_Dhoni_%28Prabhav_%2723_-_RiGI_2023%29.jpg/500px-MS_Dhoni_%28Prabhav_%2723_-_RiGI_2023%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/MS_Dhoni"
+    },
+    "mayank-agarwal": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/2_38_Agarwal_mugshot.jpg/500px-2_38_Agarwal_mugshot.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Mayank_Agarwal"
+    },
+    "miles-hammond": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/3_19_Hammond_drives.jpg/500px-3_19_Hammond_drives.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Miles_Hammond"
+    },
+    "ollie-pope": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Ollie_Pope.jpg/500px-Ollie_Pope.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ollie_Pope"
+    },
+    "nitish-kumar-reddy": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Nitish_Kumar_Reddy_BGT_2024_%28cropped%29_2.jpg/500px-Nitish_Kumar_Reddy_BGT_2024_%28cropped%29_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Nitish_Kumar_Reddy"
+    },
+    "pat-cummins": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/RSA_vs_AUS_Day_1-47_%28cropped%29.jpg/500px-RSA_vs_AUS_Day_1-47_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Pat_Cummins"
+    },
+    "pratham-singh": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Pratham12.jpg/500px-Pratham12.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Pratham_Singh"
+    },
+    "rohit-sharma": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Prime_Minister_Of_Bharat_Shri_Narendra_Damodardas_Modi_with_Shri_Rohit_Gurunath_Sharma_%28Cropped%29.jpg/500px-Prime_Minister_Of_Bharat_Shri_Narendra_Damodardas_Modi_with_Shri_Rohit_Gurunath_Sharma_%28Cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Rohit_Sharma"
+    },
+    "ravindra-jadeja": {
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2c/PM_Shri_Narendra_Modi_with_Ravindra_Jadeja_%28Cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ravindra_Jadeja"
+    },
+    "rashid-khan": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Rashid_Khan.jpg/500px-Rashid_Khan.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Rashid_Khan"
+    },
+    "ruturaj-gaikwad": {
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/27/Ruturaj_Gaikwad.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ruturaj_Gaikwad"
+    },
+    "sanju-samson": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Sanju_Samson_in_PMO_New_Delhi.jpg/500px-Sanju_Samson_in_PMO_New_Delhi.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Sanju_Samson"
+    },
+    "shimron-hetmyer": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Shimron_Hetmyer.jpg/500px-Shimron_Hetmyer.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Shimron_Hetmyer"
+    },
+    "shivam-dube": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Shivam_Dube_in_PMO_New_Delhi.jpg/500px-Shivam_Dube_in_PMO_New_Delhi.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Shivam_Dube"
+    },
+    "shubman-gill": {
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/34/Shubman_Gill_2023_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Shubman_Gill"
+    },
+    "sunil-narine": {
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Sunil_Narine.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Sunil_Narine"
+    },
+    "suryakumar-yadav": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Suryakumar_Yadav_in_PMO_New_Delhi.jpg/500px-Suryakumar_Yadav_in_PMO_New_Delhi.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Suryakumar_Yadav"
+    },
+    "suryansh-shedge": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Suryansh_Shedge.jpg/500px-Suryansh_Shedge.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Suryansh_Shedge"
+    },
+    "travis-head": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/RSA_vs_AUS_Day_3-Travis_Head-1.jpg/500px-RSA_vs_AUS_Day_3-Travis_Head-1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Travis_Head"
+    },
+    "tom-moores": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/3_41_Matthew_Revis_Tom_Moores_%28cropped%29.jpg/500px-3_41_Matthew_Revis_Tom_Moores_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Tom_Moores"
+    },
+    "tilak-varma": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Tilak_Varma_in_March_2026.png/500px-Tilak_Varma_in_March_2026.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Tilak_Varma"
+    },
+    "vaibhav-suryavanshi": {
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/68/Vaibhav_Suryavanshi_meets_PM_Modi.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Vaibhav_Sooryavanshi"
+    },
+    "vasu-vats": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/en/thumb/4/41/Flag_of_India.svg/500px-Flag_of_India.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/India_national_under-19_cricket_team"
+    },
+    "virat-kohli": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Virat_Kohli_during_the_India_vs_Aus_4th_Test_match_at_Narendra_Modi_Stadium_on_09_March_2023.jpg/500px-Virat_Kohli_during_the_India_vs_Aus_4th_Test_match_at_Narendra_Modi_Stadium_on_09_March_2023.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Virat_Kohli"
+    },
+    "wahidullah-zadran": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Flag_of_Afghanistan_%282013%E2%80%932021%29.svg/500px-Flag_of_Afghanistan_%282013%E2%80%932021%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Afghanistan_national_under-19_cricket_team"
+    },
+    "wesley-agar": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/260329_D4_Wes_Agar_01.jpg/500px-260329_D4_Wes_Agar_01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Wes_Agar"
+    },
+    "yashasvi-jaiswal": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Yashasvi_Jaiswal_in_PMO_New_Delhi.jpg/500px-Yashasvi_Jaiswal_in_PMO_New_Delhi.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Yashasvi_Jaiswal"
+    }
+  }
+}

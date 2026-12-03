@@ -1,0 +1,23 @@
+node_modules/
+client/dist/
+server/dist/
+*.tsbuildinfo
+
+# Local SQLite database & temporary source scrapes (recreated via npm run prisma:push && npm run prisma:seed)
+server/prisma/dev.db
+server/prisma/dev.db-shm
+server/prisma/dev.db-wal
+server/tmp_data/
+
+# Local environment secrets
+.env
+server/.env
+client/.env
+
+# Recorded raw/exported promotional videos (kept locally under output/)
+output/*.mp4
+output/*.webm
+output/*.wav
+
+.DS_Store
+Thumbs.db
