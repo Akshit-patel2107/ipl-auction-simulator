@@ -7,8 +7,11 @@ import type {
   UserProfile,
 } from '@shared/types';
 
+const SERVER_URL = ((import.meta.env.VITE_SERVER_URL as string | undefined) ?? '').replace(/\/+$/, '');
+
 async function request<T>(url: string, options?: RequestInit): Promise<T> {
-  const res = await fetch(url, {
+  const fullUrl = url.startsWith('/') ? `${SERVER_URL}${url}` : url;
+  const res = await fetch(fullUrl, {
     credentials: 'include',
     headers: {
       'Content-Type': 'application/json',

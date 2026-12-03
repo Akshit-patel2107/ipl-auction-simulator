@@ -43,9 +43,10 @@ export async function createSessionForUser(userId: string, res: Response): Promi
     },
   });
 
+  const crossOrigin = process.env.CROSS_ORIGIN_COOKIES === 'true';
   res.cookie(SESSION_COOKIE_NAME, rawToken, {
     httpOnly: true,
-    sameSite: 'lax',
+    sameSite: crossOrigin && process.env.NODE_ENV === 'production' ? 'none' : 'lax',
     secure: process.env.NODE_ENV === 'production',
     expires: expiresAt,
     path: '/',
@@ -76,7 +77,12 @@ export async function destroySession(rawToken: string | undefined, res: Response
     const tokenHash = hashToken(rawToken);
     await prisma.session.deleteMany({ where: { tokenHash } }).catch(() => {});
   }
-  res.clearCookie(SESSION_COOKIE_NAME, { path: '/' });
+  const crossOrigin = process.env.CROSS_ORIGIN_COOKIES === 'true';
+  res.clearCookie(SESSION_COOKIE_NAME, {
+    path: '/',
+    sameSite: crossOrigin && process.env.NODE_ENV === 'production' ? 'none' : 'lax',
+    secure: process.env.NODE_ENV === 'production',
+  });
 }
 
 export async function requireAuth(

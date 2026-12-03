@@ -48,7 +48,8 @@ class SocketClient {
 
     store.setConnectionStatus('connecting');
 
-    const socket = io('/', {
+    const serverUrl = ((import.meta.env.VITE_SERVER_URL as string | undefined) ?? '').replace(/\/+$/, '');
+    const socket = io(serverUrl || '/', {
       withCredentials: true,
       transports: ['websocket', 'polling'],
       reconnection: true,

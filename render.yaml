@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: ipl-auction-simulator
+    runtime: node
+    plan: free
+    buildCommand: npm install && npm --prefix server install && npm --prefix client install && npm run build
+    startCommand: npm --prefix server run prisma:push && npm run start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_VERSION
+        value: "24.0.0"
+      - key: NODE_ENV
+        value: production
+      - key: DATABASE_URL
+        value: file:./dev.db
+      - key: CROSS_ORIGIN_COOKIES
+        value: "true"
+      - key: SESSION_SECRET
+        generateValue: true
